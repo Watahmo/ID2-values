@@ -10,7 +10,7 @@
   {
     "name": "Light Aura",
     "val": "10-20",
-    "dm": "📊",
+    "dm": "⬜️",
     "tr": "STABLE",
     "trCls": "st",
     "nameCls": "orange"
