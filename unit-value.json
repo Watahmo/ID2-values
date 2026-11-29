@@ -2,5 +2,5 @@
     {"name": "Nulla", "val": "249", "dm": "⬜️", "tr": "STABLE", "trCls": "st", "nameCls": "green", "cat": "n"},
     {"name": "Executioner", "val": "249", "dm": "🟥", "tr": "STABLE", "trCls": "st", "nameCls": "green", "cat": "n"},
     {"name": "Astral Knight", "val": "249", "dm": "⬜️", "tr": "STABLE", "trCls": "st", "nameCls": "green", "cat": "n"},
-    {"name": "King", "val": "x", "dm": "⬜️", "tr": "STABLE", "trCls": "st", "nameCls": "green", "cat": "n"},
+    {"name": "King", "val": "x", "dm": "⬜️", "tr": "STABLE", "trCls": "st", "nameCls": "green", "cat": "n"}
 ]
