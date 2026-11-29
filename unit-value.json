@@ -1,3 +1,4 @@
 [
-    {"name": "Nulla", "val": "249", "dm": "📊", "tr": "FLUCTUATING", "trCls": "fl", "nameCls": "gold", "cat": "n"}
+    {"name": "Nulla", "val": "249", "dm": "⬜️", "tr": "FLUCTUATING", "trCls": "fl", "nameCls": "green", "cat": "n"}
+    {"name": "Executioner", "val": "249", "dm": "🟩", "tr": "FLUCTUATING", "trCls": "fl", "nameCls": "green", "cat": "n"}
 ]
