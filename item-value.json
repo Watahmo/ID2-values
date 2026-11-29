@@ -6,5 +6,13 @@
     "tr": "STABLE",
     "trCls": "stable",
     "nameCls": "purple"
-  }
+  },
+  {
+    "name": "Light Aura",
+    "val": "10-20",
+    "dm": "📊",
+    "tr": "STABLE",
+    "trCls": "st",
+    "nameCls": "orange"
+  },
 ]
