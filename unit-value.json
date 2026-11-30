@@ -1,6 +1,9 @@
 [
-    {"name": "Nulla", "val": "249", "dm": "⬜️", "tr": "STABLE", "trCls": "st", "nameCls": "green", "cat": "n"},
-    {"name": "Executioner", "val": "249", "dm": "🟥", "tr": "STABLE", "trCls": "st", "nameCls": "green", "cat": "n"},
-    {"name": "Astral Knight", "val": "249", "dm": "⬜️", "tr": "STABLE", "trCls": "st", "nameCls": "green", "cat": "n"},
-    {"name": "King", "val": "x", "dm": "⬜️", "tr": "STABLE", "trCls": "st", "nameCls": "green", "cat": "n"}
+    {"name": "Nulla", "val": "249", "dm": "🟥", "tr": "STABLE", "trCls": "st", "nameCls": "green", "cat": "n"},
+    {"name": "Executioner", "val": "249", "dm": "🟨", "tr": "STABLE", "trCls": "st", "nameCls": "green", "cat": "n"},
+    {"name": "Astral Knight", "val": "249", "dm": "🟥", "tr": "STABLE", "trCls": "st", "nameCls": "green", "cat": "n"},
+    {"name": "King", "val": "100", "dm": "🟨", "tr": "STABLE", "trCls": "st", "nameCls": "red", "cat": "n"},
+    {"name": "Angel", "val": "1", "dm": "🟥", "tr": "STABLE", "trCls": "st", "nameCls": "red", "cat": "n"},
+    {"name": "Minigunner", "val": "2", "dm": "🟨", "tr": "STABLE", "trCls": "st", "nameCls": "red", "cat": "n"},
+    {"name": "Golden Railgunner", "val": "5", "dm": "⬜️", "tr": "DROPPING", "trCls": "dropping", "nameCls": "red", "cat": "n"},
 ]
