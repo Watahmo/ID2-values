@@ -10,9 +10,9 @@
     {"name": "Golden Railgunner", "val": "5", "dm": "⬜️", "tr": "DROPPING", "trCls": "dropping", "nameCls": "red", "cat": "n"},
     {"name": "Golden Businessman", "val": "35", "dm": "🟨", "tr": "STABLE", "trCls": "stable", "nameCls": "red", "cat": "n"},
     {"name": "King", "val": "300", "dm": "🟩", "tr": "STABLE", "trCls": "stable", "nameCls": "shiny", "cat": "s"},
-    {"name": "Golden Railgunner", "val": "25", "dm": "🟥", "tr": "STABLE", "trCls": "stable", "nameCls": "shiny", "cat": "s"}
+    {"name": "Golden Railgunner", "val": "25", "dm": "🟥", "tr": "STABLE", "trCls": "stable", "nameCls": "shiny", "cat": "s"},
     {"name": "Minigunner", "val": "350", "dm": "🟨", "tr": "STABLE", "trCls": "stable", "nameCls": "shiny", "cat": "s"},
     {"name": "Sorcerer", "val": "300", "dm": "⬜️", "tr": "STABLE", "trCls": "stable", "nameCls": "shiny", "cat": "s"},
     {"name": "Signal", "val": "300", "dm": "⬜️", "tr": "STABLE", "trCls": "stable", "nameCls": "shiny", "cat": "s"},
-    {"name": "Angel", "val": "5", "dm": "🟨", "tr": "STABLE", "trCls": "stable", "nameCls": "shiny", "cat": "s"},
+    {"name": "Angel", "val": "5", "dm": "🟨", "tr": "STABLE", "trCls": "stable", "nameCls": "shiny", "cat": "s"}
 ]
