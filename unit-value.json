@@ -1,11 +1,11 @@
 [
-    {"name": "Nulla", "val": "249", "dm": "🟥", "tr": "STABLE", "trCls": "st", "nameCls": "green", "cat": "n"},
-    {"name": "Executioner", "val": "249", "dm": "🟨", "tr": "STABLE", "trCls": "st", "nameCls": "green", "cat": "n"},
-    {"name": "Astral Knight", "val": "249", "dm": "🟥", "tr": "STABLE", "trCls": "st", "nameCls": "green", "cat": "n"},
+    {"name": "Nulla", "val": "249", "dm": "🟥", "tr": "STABLE", "trCls": "stable", "nameCls": "green", "cat": "n"},
+    {"name": "Executioner", "val": "249", "dm": "🟨", "tr": "STABLE", "trCls": "stable", "nameCls": "green", "cat": "n"},
+    {"name": "Astral Knight", "val": "249", "dm": "🟥", "tr": "STABLE", "trCls": "stable", "nameCls": "green", "cat": "n"},
     {"name": "Astral Demon", "val": "35", "dm": "🟥", "tr": "DROPPING", "trCls": "dropping", "nameCls": "blue", "cat": "n"},
-    {"name": "Dark Ember", "val": "45", "dm": "🟩", "tr": "STABLE", "trCls": "st", "nameCls": "blue", "cat": "n"},
-    {"name": "King", "val": "100", "dm": "🟨", "tr": "STABLE", "trCls": "st", "nameCls": "red", "cat": "n"},
-    {"name": "Angel", "val": "1", "dm": "🟥", "tr": "STABLE", "trCls": "st", "nameCls": "red", "cat": "n"},
-    {"name": "Minigunner", "val": "2", "dm": "🟨", "tr": "STABLE", "trCls": "st", "nameCls": "red", "cat": "n"},
+    {"name": "Dark Ember", "val": "45", "dm": "🟩", "tr": "STABLE", "trCls": "stable", "nameCls": "blue", "cat": "n"},
+    {"name": "King", "val": "100", "dm": "🟨", "tr": "STABLE", "trCls": "stable", "nameCls": "red", "cat": "n"},
+    {"name": "Angel", "val": "1", "dm": "🟥", "tr": "STABLE", "trCls": "stable", "nameCls": "red", "cat": "n"},
+    {"name": "Minigunner", "val": "2", "dm": "🟨", "tr": "STABLE", "trCls": "stable", "nameCls": "red", "cat": "n"},
     {"name": "Golden Railgunner", "val": "5", "dm": "⬜️", "tr": "DROPPING", "trCls": "dropping", "nameCls": "red", "cat": "n"}
 ]
