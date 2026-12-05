@@ -14,6 +14,6 @@
     {"name": "Minigunner", "val": "300", "dm": "⬜️", "tr": "STABLE", "trCls": "stable", "nameCls": "shiny", "cat": "shiny"},
     {"name": "Sorcerer", "val": "300", "dm": "⬜️", "tr": "STABLE", "trCls": "stable", "nameCls": "shiny", "cat": "shiny"},
     {"name": "Signal", "val": "300", "dm": "⬜️", "tr": "STABLE", "trCls": "stable", "nameCls": "shiny", "cat": "shiny"},
-    {"name": "Angel", "val": "5", "dm": "🟨", "tr": "STABLE", "trCls": "stable", "nameCls": "shiny", "cat": "shiny"}
+    {"name": "Angel", "val": "5", "dm": "🟨", "tr": "STABLE", "trCls": "stable", "nameCls": "shiny", "cat": "shiny"},
     {"name": "I give up maybe all asc +100 ", "cat": "ascended"}
 ]
