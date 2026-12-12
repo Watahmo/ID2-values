@@ -16,5 +16,5 @@
     {"name": "Sorcerer", "val": "200", "dm": "⬜️", "tr": "STABLE", "trCls": "stable", "nameCls": "shiny", "cat": "shiny"},
     {"name": "Signal", "val": "200", "dm": "⬜️", "tr": "STABLE", "trCls": "stable", "nameCls": "shiny", "cat": "shiny"},
     {"name": "Angel", "val": "5", "dm": "🟨", "tr": "STABLE", "trCls": "stable", "nameCls": "shiny", "cat": "shiny"},
-    {"name": "Ascended units", "val": "+100", "dm": "⬜️", "tr": "STABLE", "trCls": "st", "nameCls": "ascended", "cat": "ascended"}
+    {"name": "Ascended units", "val": "+100-200?", "dm": "⬜️", "tr": "STABLE", "trCls": "st", "nameCls": "ascended", "cat": "ascended"}
 ]
