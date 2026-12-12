@@ -2,7 +2,7 @@
     {"name": "Nulla", "val": "180", "dm": "🟥", "tr": "STABLE", "trCls": "stable", "nameCls": "green", "cat": "n"},
     {"name": "Executioner", "val": "190", "dm": "🟩", "tr": "STABLE", "trCls": "stable", "nameCls": "green", "cat": "n"},
     {"name": "Astral Knight", "val": "170", "dm": "🟥", "tr": "STABLE", "trCls": "stable", "nameCls": "green", "cat": "n"},
-    {"name": "Astral Demon", "val": "25", "dm": "🟥", "tr": "DROPPING", "trCls": "dropping", "nameCls": "blue", "cat": "n"},
+    {"name": "Astral Demon", "val": "25", "dm": "🟥", "tr": "STABLE", "trCls": "stable", "nameCls": "blue", "cat": "n"},
     {"name": "Dark Ember", "val": "30", "dm": "🟩", "tr": "DROPPING", "trCls": "dropping", "nameCls": "blue", "cat": "n"},
     {"name": "King", "val": "150", "dm": "🟥", "tr": "STABLE", "trCls": "stable", "nameCls": "blue", "cat": "n"},
     {"name": "Angel", "val": "1", "dm": "🟥", "tr": "STABLE", "trCls": "stable", "nameCls": "red", "cat": "n"},
