@@ -2,7 +2,7 @@
     {"name": "Nulla", "val": "180", "dm": "🟥", "tr": "STABLE", "trCls": "stable", "nameCls": "green", "cat": "n"},
     {"name": "Executioner", "val": "190", "dm": "🟩", "tr": "STABLE", "trCls": "stable", "nameCls": "green", "cat": "n"},
     {"name": "Astral Knight", "val": "170", "dm": "🟥", "tr": "STABLE", "trCls": "stable", "nameCls": "green", "cat": "n"},
-    {"name": "C.L.A.U.S.E", "val": "200", "dm": "⬜️", "tr": "STABLE", "trCls": "st", "nameCls": "green", "cat": "n"},
+    {"name": "C.L.A.U.S.E", "val": "200", "dm": "⬜️", "tr": "STABLE", "trCls": "stable", "nameCls": "green", "cat": "n"},
     {"name": "Astral Demon", "val": "25", "dm": "🟥", "tr": "STABLE", "trCls": "stable", "nameCls": "blue", "cat": "n"},
     {"name": "Dark Ember", "val": "30", "dm": "🟩", "tr": "DROPPING", "trCls": "dropping", "nameCls": "blue", "cat": "n"},
     {"name": "King", "val": "150", "dm": "🟥", "tr": "STABLE", "trCls": "stable", "nameCls": "blue", "cat": "n"},
@@ -17,5 +17,6 @@
     {"name": "Sorcerer", "val": "200", "dm": "⬜️", "tr": "STABLE", "trCls": "stable", "nameCls": "shiny", "cat": "shiny"},
     {"name": "Signal", "val": "200", "dm": "⬜️", "tr": "STABLE", "trCls": "stable", "nameCls": "shiny", "cat": "shiny"},
     {"name": "Angel", "val": "5", "dm": "🟨", "tr": "STABLE", "trCls": "stable", "nameCls": "shiny", "cat": "shiny"},
-    {"name": "Ascended units", "val": "+100-200?", "dm": "⬜️", "tr": "STABLE", "trCls": "st", "nameCls": "ascended", "cat": "ascended"}
+    {"name": "Ascended units", "val": "+100-200?", "dm": "⬜️", "tr": "STABLE", "trCls": "stable", "nameCls": "ascended", "cat": "ascended"}
 ]
+ 
